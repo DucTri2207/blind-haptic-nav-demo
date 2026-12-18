@@ -12,7 +12,6 @@
 | **Tài liệu hướng dẫn cài đặt & sử dụng** | Markdown (xem trực tiếp) | [docs/HUONG_DAN_SU_DUNG.md](docs/HUONG_DAN_SU_DUNG.md) |
 | **Slide: Cảm biến rung smartphone** (9 trang) | PDF (xem trực tiếp trên GitHub) | [docs/Slide_Cam_Bien_Rung_Smartphone.pdf](docs/Slide_Cam_Bien_Rung_Smartphone.pdf) |
 | **Slide: Cảm biến rung smartphone** (bản chỉnh sửa) | PowerPoint (`.pptx`) | [docs/Slide_Cam_Bien_Rung_Smartphone.pptx](docs/Slide_Cam_Bien_Rung_Smartphone.pptx) |
-| **Slide gốc trên Canva** | Canva View Link | [Xem trên Canva]([https://www.canva.com/d/IAFtDYMH9f2JEva](https://www.canva.com/design/DAHdNc8h2-8/j7QI4rXjd7G0oAwbVeLHFw/edit)) |
 
 ---
 
