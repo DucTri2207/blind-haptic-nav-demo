@@ -3,7 +3,7 @@
 Ứng dụng Flutter minh họa hệ thống **cảnh báo vật cản và dẫn đường xúc giác cho người khiếm thị**, kết hợp **Camera AI ngoại tuyến** (`google_mlkit_object_detection` + TensorFlow Lite), **phản hồi xúc giác** (`vibration`) và **cảm biến từ kế** (`sensors_plus`).
 
 - **Video demo trên YouTube:** [Xem Video Demo](https://youtube.com/shorts/jQ8pQN0q-gQ)
-- **Slide thuyết trình:** [PDF](Slide_Cam_Bien_Rung_Smartphone.pdf) | [PowerPoint (.pptx)](Slide_Cam_Bien_Rung_Smartphone.pptx) | [Canva](https://www.canva.com/d/IAFtDYMH9f2JEva)
+- **Slide thuyết trình:** [PDF](Slide_Cam_Bien_Rung_Smartphone.pdf) | [PowerPoint (.pptx)](Slide_Cam_Bien_Rung_Smartphone.pptx)
 
 ---
 

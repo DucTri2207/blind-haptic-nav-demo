@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | **Video Demo ứng dụng** | YouTube | [Xem Video Demo trên YouTube](https://youtube.com/shorts/jQ8pQN0q-gQ) |
 | **Tài liệu hướng dẫn cài đặt & sử dụng** | Markdown (xem trực tiếp) | [docs/HUONG_DAN_SU_DUNG.md](docs/HUONG_DAN_SU_DUNG.md) |
-| **Slide: Cảm biến rung smartphone** (9 trang) | PDF (xem trực tiếp trên GitHub) | [docs/Slide_Cam_Bien_Rung_Smartphone.pdf](docs/Slide_Cam_Bien_Rung_Smartphone.pdf) |
+| **Slide: Cảm biến rung smartphone** (8 trang) | PDF (xem trực tiếp trên GitHub) | [docs/Slide_Cam_Bien_Rung_Smartphone.pdf](docs/Slide_Cam_Bien_Rung_Smartphone.pdf) |
 | **Slide: Cảm biến rung smartphone** (bản chỉnh sửa) | PowerPoint (`.pptx`) | [docs/Slide_Cam_Bien_Rung_Smartphone.pptx](docs/Slide_Cam_Bien_Rung_Smartphone.pptx) |
 
 ---
